@@ -5,8 +5,8 @@ import os
 # then one brief parenthetical reason, all on a single line
 # inside the 140-character gate. The joke has to survive
 # being read mid-incident, so it stays short and specific.
-# v2 angle: staging as the liar prod trusted — betrayal beats summoning.
-text = "Staging Lied Again (prod believed every word)"
+# v3 angle: the backup was set dressing; restore only applauds the fire.
+text = "Backup Was Decorative (restore button just applauds)"
 
 assert 1 <= len(text) <= 140, len(text)
 assert "\n" not in text
