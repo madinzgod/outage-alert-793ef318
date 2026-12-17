@@ -5,8 +5,8 @@ import os
 # then one brief parenthetical reason, all on a single line
 # inside the 140-character gate. The joke has to survive
 # being read mid-incident, so it stays short and specific.
-# v5 angle: escalation escapes the team — grandma now runs the incident.
-text = "Pager Woke Grandma (she's now incident commander)"
+# v6 angle: the cure defected — the rollback itself needs rolling back.
+text = "Rollback Needs Rollback (the fix joined the outage)"
 
 assert 1 <= len(text) <= 140, len(text)
 assert "\n" not in text
