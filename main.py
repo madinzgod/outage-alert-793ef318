@@ -5,8 +5,8 @@ import os
 # then one brief parenthetical reason, all on a single line
 # inside the 140-character gate. The joke has to survive
 # being read mid-incident, so it stays short and specific.
-# v4 angle: orchestrator as predator, hiding behind its own feature name.
-text = "Kubernetes Ate Prod (it calls that self-healing)"
+# v5 angle: escalation escapes the team — grandma now runs the incident.
+text = "Pager Woke Grandma (she's now incident commander)"
 
 assert 1 <= len(text) <= 140, len(text)
 assert "\n" not in text
