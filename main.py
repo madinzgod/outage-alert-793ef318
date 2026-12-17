@@ -5,8 +5,8 @@ import os
 # then one brief parenthetical reason, all on a single line
 # inside the 140-character gate. The joke has to survive
 # being read mid-incident, so it stays short and specific.
-# v3 angle: the backup was set dressing; restore only applauds the fire.
-text = "Backup Was Decorative (restore button just applauds)"
+# v4 angle: orchestrator as predator, hiding behind its own feature name.
+text = "Kubernetes Ate Prod (it calls that self-healing)"
 
 assert 1 <= len(text) <= 140, len(text)
 assert "\n" not in text
